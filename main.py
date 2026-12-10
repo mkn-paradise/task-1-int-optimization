@@ -16,10 +16,6 @@ def countNM(isPositive):
         b += count
     return a - count
 
-def main():
-    N = countNM(True)
-    M = countNM(False)
-    print(M, N)
-
-if __name__ == "__main__":
-    main()
+N = countNM(True)
+M = countNM(False)
+print(M, N)
